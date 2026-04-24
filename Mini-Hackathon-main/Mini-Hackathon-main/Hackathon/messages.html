@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HelpHub AI - Messages</title>
+    <!-- Importing Inter Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style4.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <div class="navbar-wrapper">
+        <nav class="navbar">
+            <div class="logo">
+                <div class="logo-box">H</div>
+                <span class="logo-text">HelpHub AI</span>
+            </div>
+            <div class="nav-links">
+                <a href="dashboard.html">Dashboard</a>
+                <a href="explore.html">Explore</a>
+                <a href="messages.html" class="active">Messages</a>
+            </div>
+        </nav>
+    </div>
+
+    <div class="wrapper">
+        <!-- Top Dark Card -->
+        <div class="top-card">
+            <div class="section-label text-light">INTERACTION / MESSAGING</div>
+            <h1>Keep support moving through direct<br>communication.</h1>
+            <p>Basic messaging gives helpers and requesters a clear follow-up path once a match happens.</p>
+        </div>
+
+        <!-- Bottom Container -->
+        <div class="bottom-container">
+            <!-- Left Card: Recent Messages -->
+            <div class="left-card">
+                <div class="section-label">CONVERSATION STREAM</div>
+                <h2>Recent messages</h2>
+
+                <div class="message-list">
+                    <div class="message-card">
+                        <div class="message-content">
+                            <h3>Ayesha Khan &rarr; Sara Noor</h3>
+                            <p>I checked your portfolio request. Share the breakpoint screenshots and I can suggest fixes.</p>
+                        </div>
+                        <div class="time-badge">09:45<br>AM</div>
+                    </div>
+
+                    <div class="message-card">
+                        <div class="message-content">
+                            <h3>Hassan Ali &rarr; Ayesha Khan</h3>
+                            <p>Your event poster concept is solid. I would tighten the CTA and reduce the background texture.</p>
+                        </div>
+                        <div class="time-badge">11:10<br>AM</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Card: Send Message -->
+            <div class="right-card">
+                <div class="section-label">SEND MESSAGE</div>
+                <h2>Start a<br>conversation</h2>
+
+                <form class="message-form">
+                    <div class="form-group">
+                        <label>To</label>
+                        <select>
+                            <option>Ayesha Khan</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Message</label>
+                        <textarea placeholder="Share support details, ask for files, or suggest next steps."></textarea>
+                    </div>
+
+                    <button type="button" class="btn">Send</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HelpHub AI - Create Request</title>
+    <!-- Importing Inter Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style8.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <div class="navbar-wrapper">
+        <nav class="navbar">
+            <div class="logo">
+                <div class="logo-box">H</div>
+                <span class="logo-text">HelpHub AI</span>
+            </div>
+            <div class="nav-links">
+                <a href="dashboard.html">Dashboard</a>
+                <a href="explore.html">Explore</a>
+                <a href="createrequest.html" class="active">Create Request</a>
+            </div>
+        </nav>
+    </div>
+
+    <div class="wrapper">
+        <!-- Top Dark Card -->
+        <div class="top-card">
+            <div class="section-label text-light">CREATE REQUEST</div>
+            <h1>Turn a rough problem into a clear help<br>request.</h1>
+            <p>Use built-in AI suggestions for category, urgency, tags, and a stronger description rewrite.</p>
+        </div>
+
+        <!-- Bottom Container -->
+        <div class="bottom-container">
+            <!-- Left Card: Form -->
+            <div class="left-card">
+                <form class="request-form">
+                    <div class="form-group">
+                        <label>Title</label>
+                        <input type="text" placeholder="Need review on my JavaScript quiz app before submission">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Description</label>
+                        <textarea placeholder="Explain the challenge, your current progress, deadline, and what kind of help would be useful."></textarea>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group half">
+                            <label>Tags</label>
+                            <input type="text" value="JavaScript, Debugging, Review">
+                        </div>
+                        <div class="form-group half">
+                            <label>Category</label>
+                            <select>
+                                <option>Web Development</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group half-width">
+                        <label>Urgency</label>
+                        <select>
+                            <option>High</option>
+                        </select>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="button" class="btn-outline">Apply AI suggestions</button>
+                        <button type="button" class="btn-primary">Publish request</button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Right Card: AI Assistant -->
+            <div class="right-card">
+                <div class="section-label">AI ASSISTANT</div>
+                <h2>Smart request<br>guidance</h2>
+
+                <div class="ai-suggestions-list">
+                    <div class="suggestion-row">
+                        <span class="suggestion-label">Suggested category</span>
+                        <span class="suggestion-value">Community</span>
+                    </div>
+                    <div class="suggestion-row">
+                        <span class="suggestion-label">Detected urgency</span>
+                        <span class="suggestion-value">Low</span>
+                    </div>
+                    <div class="suggestion-row">
+                        <span class="suggestion-label">Suggested tags</span>
+                        <span class="suggestion-value">Add more detail for smarter tags</span>
+                    </div>
+                    <div class="suggestion-row">
+                        <span class="suggestion-label">Rewrite<br>suggestion</span>
+                        <span class="suggestion-value">Start describing the challenge to<br>generate a stronger version.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,312 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    /* Soft gradient background resembling the image */
+    background: linear-gradient(135deg, #e0f0ea 0%, #f7f1e6 50%, #fae2ce 100%);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #333;
+}
+
+/* Wrapper to constrain width and center content */
+.wrapper {
+    width: 100%;
+    max-width: 1080px;
+    padding: 0 24px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Navigation Bar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 0;
+    width: 100%;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-box {
+    width: 42px;
+    height: 42px;
+    background-color: #179e83;
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+}
+
+.logo-text {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1a3229;
+}
+
+.nav-links {
+    display: flex;
+    gap: 32px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #555;
+    font-size: 15px;
+    font-weight: 400;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover {
+    color: #111;
+}
+
+/* Main Container Layout */
+.container {
+    display: flex;
+    gap: 24px;
+    width: 100%;
+    flex: 1;
+    margin-bottom: 40px;
+}
+
+/* Common Card Styles */
+.left-card, .right-card {
+    flex: 1;
+    border-radius: 28px;
+    padding: 48px;
+}
+
+/* Left Card Specifics */
+.left-card {
+    background-color: #16332a;
+    color: white;
+}
+
+/* Right Card Specifics */
+.right-card {
+    background-color: #faf9f4;
+    box-shadow: 0 24px 48px rgba(0, 0, 0, 0.04);
+}
+
+/* Typography inside cards */
+.subtitle {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.left-card .subtitle {
+    color: #8baba1;
+}
+
+.right-card .subtitle {
+    color: #167a65;
+}
+
+.left-card h1 {
+    font-size: 52px;
+    line-height: 1.1;
+    font-weight: 700;
+    margin-bottom: 24px;
+    letter-spacing: -1.5px;
+}
+
+.right-card h2 {
+    font-size: 36px;
+    line-height: 1.2;
+    font-weight: 700;
+    margin-bottom: 32px;
+    letter-spacing: -1px;
+    color: #1a1a1a;
+}
+
+.left-card p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #b4c5c0;
+    margin-bottom: 28px;
+}
+
+/* Bullet Points */
+.left-card ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.left-card li {
+    font-size: 14.5px;
+    line-height: 1.6;
+    color: #b4c5c0;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: flex-start;
+}
+
+.left-card li::before {
+    content: "•";
+    color: #b4c5c0;
+    font-size: 20px;
+    margin-right: 12px;
+    line-height: 1.2;
+}
+
+/* Forms */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.row {
+    display: flex;
+    gap: 16px;
+}
+
+.half {
+    flex: 1;
+}
+
+label {
+    display: block;
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 8px;
+    color: #4a4a4a;
+}
+
+select, input {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #e2e0d8;
+    border-radius: 12px;
+    font-size: 14px;
+    color: #222;
+    outline: none;
+    background-color: #ffffff;
+    font-family: inherit;
+    transition: all 0.2s;
+}
+
+select:focus, input:focus {
+    border-color: #179e83;
+    box-shadow: 0 0 0 3px rgba(23, 158, 131, 0.1);
+}
+
+/* Custom Select Arrow */
+select {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23555' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 16px center;
+    padding-right: 40px;
+    cursor: pointer;
+}
+
+/* Button */
+.btn {
+    width: 100%;
+    padding: 16px;
+    background-color: #1ca386;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: background-color 0.2s;
+}
+
+.btn a{
+    color: white;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background-color: #15876f;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+    .container {
+        flex-direction: column;
+    }
+    .left-card, .right-card {
+        padding: 32px;
+    }
+    .left-card h1 {
+        font-size: 40px;
+    }
+    .right-card h2 {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 16px;
+        padding: 24px 0;
+    }
+    .nav-links {
+        gap: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .row {
+        flex-direction: column;
+        gap: 16px;
+    }
+    .left-card, .right-card {
+        padding: 24px;
+        border-radius: 20px;
+    }
+    .left-card h1 {
+        font-size: 32px;
+    }
+}
+
+@media (max-width: 400px) {
+    .wrapper {
+        padding: 0 16px;
+    }
+    .left-card h1 {
+        font-size: 28px;
+    }
+    .right-card h2 {
+        font-size: 24px;
+    }
+    .left-card, .right-card {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 320px) {
+    .wrapper {
+        padding: 0 10px;
+    }
+    .left-card h1 {
+        font-size: 26px;
+    }
+    .right-card h2 {
+        font-size: 22px;
+    }
+    .nav-links {
+        gap: 12px;
+    }
+}
